@@ -1,5 +1,5 @@
 // Change this if your backend runs on a different URL/port
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://backend-5mg7.vercel.app/api";
 
 function getToken() {
   return localStorage.getItem("token");
