@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard | College Event Management</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <h1>🎓 College Event Management</h1>
+  <div class="nav-right">
+    <span id="welcomeMsg"></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2 class="section-title">Upcoming Events</h2>
+    <div class="msg" id="eventsMsg"></div>
+    <div class="event-grid" id="eventsGrid">
+      <p class="empty-state">Loading events...</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">My Registrations</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Event</th>
+          <th>Date</th>
+          <th>Venue</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="myRegistrationsBody">
+        <tr><td colspan="4" class="empty-state">Loading...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

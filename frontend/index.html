@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event Management | Login</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="auth-wrapper">
+  <div class="auth-box">
+    <h2>College Event Management</h2>
+    <p class="subtitle">Sign in to explore and register for college events</p>
+
+    <div class="tabs">
+      <button id="tabLogin" class="active" onclick="switchTab('login')">Login</button>
+      <button id="tabRegister" onclick="switchTab('register')">Register</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm">
+      <label>Email</label>
+      <input type="email" id="loginEmail" required placeholder="you@college.edu">
+
+      <label>Password</label>
+      <input type="password" id="loginPassword" required placeholder="••••••••">
+
+      <button type="submit" class="btn-primary">Login</button>
+      <div class="msg" id="loginMsg"></div>
+    </form>
+
+    <!-- REGISTER FORM -->
+    <form id="registerForm" style="display:none;">
+      <label>Full Name</label>
+      <input type="text" id="regName" required placeholder="Your name">
+
+      <label>Email</label>
+      <input type="email" id="regEmail" required placeholder="you@college.edu">
+
+      <label>Department</label>
+      <input type="text" id="regDept" placeholder="e.g. BCA, MERN batch">
+
+      <label>Password</label>
+      <input type="password" id="regPassword" required placeholder="Minimum 6 characters">
+
+      <label>Register as</label>
+      <select id="regRole">
+        <option value="student">Student</option>
+        <option value="admin">Admin (event organizer)</option>
+      </select>
+
+      <button type="submit" class="btn-primary">Create Account</button>
+      <div class="msg" id="registerMsg"></div>
+    </form>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
